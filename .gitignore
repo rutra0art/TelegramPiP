@@ -1,0 +1,24 @@
+# Local credentials and signing material
+.signing/
+*.keychain
+*.keychain-db
+*.p12
+*.pfx
+*.pem
+*.cer
+*.key
+password
+.env
+.env.*
+
+# App bundles, upgrade backups and test output
+*.app/
+*.bundle-backup/
+.update.*/
+*.dSYM/
+*.icns
+*.iconset/
+*.zip
+.build/
+__pycache__/
+.DS_Store
